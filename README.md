@@ -8,6 +8,7 @@
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0008-string-to-integer-atoi) |
 | [0049-group-anagrams](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0049-group-anagrams) |
 | [0227-basic-calculator-ii](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0227-basic-calculator-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0438-find-all-anagrams-in-a-string) |
