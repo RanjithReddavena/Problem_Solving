@@ -13,6 +13,7 @@
 | [0227-basic-calculator-ii](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0227-basic-calculator-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0443-string-compression) |
+| [0516-longest-palindromic-subsequence](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0692-top-k-frequent-words) |
 ## Stack
@@ -62,4 +63,8 @@
 | ------- |
 | [0443-string-compression](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0567-permutation-in-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0516-longest-palindromic-subsequence](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0516-longest-palindromic-subsequence) |
 <!---LeetCode Topics End-->
