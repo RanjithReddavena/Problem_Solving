@@ -12,6 +12,7 @@
 | [0049-group-anagrams](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0049-group-anagrams) |
 | [0227-basic-calculator-ii](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0227-basic-calculator-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0443-string-compression](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0692-top-k-frequent-words) |
 ## Stack
@@ -59,5 +60,6 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0443-string-compression](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
