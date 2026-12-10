@@ -16,6 +16,7 @@
 | [0516-longest-palindromic-subsequence](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0692-top-k-frequent-words) |
+| [1651-shuffle-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/1651-shuffle-string) |
 ## Stack
 |  |
 | ------- |
@@ -37,6 +38,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0049-group-anagrams) |
 | [0692-top-k-frequent-words](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0692-top-k-frequent-words) |
+| [1651-shuffle-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/1651-shuffle-string) |
 ## Sorting
 |  |
 | ------- |
