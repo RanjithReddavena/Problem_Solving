@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0227-basic-calculator-ii](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0227-basic-calculator-ii) |
+| [4332-check-good-integer](https://github.com/RanjithReddavena/Problem_Solving/tree/master/4332-check-good-integer) |
 ## String
 |  |
 | ------- |
@@ -69,4 +70,8 @@
 |  |
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0516-longest-palindromic-subsequence) |
+## Simulation
+|  |
+| ------- |
+| [4332-check-good-integer](https://github.com/RanjithReddavena/Problem_Solving/tree/master/4332-check-good-integer) |
 <!---LeetCode Topics End-->
