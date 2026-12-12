@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0128-longest-consecutive-sequence) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0692-top-k-frequent-words) |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0128-longest-consecutive-sequence) |
 | [0692-top-k-frequent-words](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0692-top-k-frequent-words) |
 | [1651-shuffle-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/1651-shuffle-string) |
 ## Sorting
@@ -74,4 +76,8 @@
 |  |
 | ------- |
 | [4332-check-good-integer](https://github.com/RanjithReddavena/Problem_Solving/tree/master/4332-check-good-integer) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
