@@ -41,6 +41,7 @@
 | [0049-group-anagrams](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0128-longest-consecutive-sequence) |
 | [0692-top-k-frequent-words](https://github.com/RanjithReddavena/Problem_Solving/tree/master/0692-top-k-frequent-words) |
+| [1528-kids-with-the-greatest-number-of-candies](https://github.com/RanjithReddavena/Problem_Solving/tree/master/1528-kids-with-the-greatest-number-of-candies) |
 | [1651-shuffle-string](https://github.com/RanjithReddavena/Problem_Solving/tree/master/1651-shuffle-string) |
 ## Sorting
 |  |
